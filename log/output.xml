@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.3 on win32)" generated="2026-06-01T13:38:58.740219" rpa="false" schemaversion="5">
+<suite id="s1" name="My Porsche App start" source="C:\Users\etorun\PycharmProjects\MyPorsche_Project\Test\My_Porsche_App_start.robot">
+<test id="s1-t1" name="Open_Application" line="12">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>http://localhost:4723</arg>
+<arg>platformName=Android</arg>
+<arg>deviceName=emulator-5556</arg>
+<arg>appPackage=com.porsche.one</arg>
+<arg>appActivity=de.porsche.product.MainActivity</arg>
+<arg>automationName=UiAutomator2</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-06-01T13:38:59.108178" elapsed="10.152476"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:11.610687" level="INFO">xpath criteria: //android.widget.CheckBox[@resource-id="onboarding_gateKeeper_legalConsent_checkbox"]</msg>
+<arg>${CHECK-BOX}</arg>
+<doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-01T13:39:09.261213" elapsed="2.351360"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:11.614774" level="INFO">Clicking element '//android.widget.CheckBox[@resource-id="onboarding_gateKeeper_legalConsent_checkbox"]'.</msg>
+<msg time="2026-06-01T13:39:12.490475" level="INFO">xpath criteria: //android.widget.CheckBox[@resource-id="onboarding_gateKeeper_legalConsent_checkbox"]</msg>
+<arg>${CHECK-BOX}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-01T13:39:11.613087" elapsed="0.877647"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:12.492623" level="INFO">Clicking element '//android.widget.Button'.</msg>
+<msg time="2026-06-01T13:39:13.821454" level="INFO">xpath criteria: //android.widget.Button</msg>
+<arg>${CONFIRM-CONTINUE-BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-01T13:39:12.491006" elapsed="1.330736"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:14.161440" level="INFO">xpath criteria: //android.view.View[@resource-id="onboarding_gateKeeper_accept_analytics_btn"]/android.widget.Button</msg>
+<arg>${ACCEPT_BUTTON}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-01T13:39:13.822012" elapsed="0.339675"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:14.162783" level="INFO">Clicking element 'xpath=//android.view.View[@resource-id="onboarding_gateKeeper_accept_analytics_btn"]/android.widget.Button'.</msg>
+<msg time="2026-06-01T13:39:14.597774" level="INFO">xpath criteria: //android.view.View[@resource-id="onboarding_gateKeeper_accept_analytics_btn"]/android.widget.Button</msg>
+<arg>${ACCEPT_BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-01T13:39:14.161866" elapsed="0.436416"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:16.723562" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.android.permissioncontroller:id/permission_allow_button"]
+xpath criteria: //android.widget.Button[@resource-id="com.android.permissioncontroller:id/permission_allow_button"]</msg>
+<arg>${ALLOW_BUTTON}</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-01T13:39:14.598695" elapsed="2.125088"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-01T13:39:16.724838" level="INFO">Clicking element 'xpath=//android.widget.Button[@resource-id="com.android.permissioncontroller:id/permission_allow_button"]'.</msg>
+<msg time="2026-06-01T13:39:16.870336" level="INFO">xpath criteria: //android.widget.Button[@resource-id="com.android.permissioncontroller:id/permission_allow_button"]</msg>
+<arg>${ALLOW_BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-01T13:39:16.723983" elapsed="0.146615"/>
+</kw>
+<status status="PASS" start="2026-06-01T13:38:59.107420" elapsed="17.763479"/>
+</test>
+<status status="PASS" start="2026-06-01T13:38:58.763746" elapsed="18.108010"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="My Porsche App start" id="s1" pass="1" fail="0" skip="0">My Porsche App start</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

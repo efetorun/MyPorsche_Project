@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.3 on win32)" generated="2026-06-01T10:45:46.562920" rpa="false" schemaversion="5">
+<suite id="s1" name="My Porsche App start" source="C:\Users\etorun\PycharmProjects\MyPorsche_Project\Test\My_Porsche_App_start.robot">
+<test id="s1-t1" name="Open_Application" line="5">
+<kw name="Open Application" owner="AppiumLibrary">
+<msg time="2026-06-01T10:45:46.927202" level="TRACE">Arguments: [ 'http://localhost:4723/wd/hub' | platformName='Android' | deviceName='emulator-5556' | appPckage='com.porsche.one' | appActivity='de.porsche.product.MainActivity' | automationName='Uiautomotor2' ]</msg>
+<msg time="2026-06-01T10:45:46.927700" level="DEBUG">POST http://localhost:4723/wd/hub/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'platformName': 'Android', 'appium:deviceName': 'emulator-5556', 'appium:appPckage': 'com.porsche.one', 'appium:appActivity': 'de.porsche.product.MainActivity', 'appium:automationName': 'Uiautomotor2'}}}</msg>
+<msg time="2026-06-01T10:45:46.928133" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-06-01T10:45:46.976638" level="DEBUG">http://localhost:4723 "POST /wd/hub/session HTTP/1.1" 404 0</msg>
+<msg time="2026-06-01T10:45:46.976832" level="DEBUG">Remote response: status=404 | data={"value":{"error":"unknown command","message":"The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.","stacktrace":"UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.\n    at catch404Handler (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\@appium\\base-driver\\build\\lib\\express\\middleware.js:144:65)\n    at Layer.handleRequest (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:295:15\n    at param (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:600:14)\n    at param (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:610:14)\n    at processParams (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:664:3)\n    at next (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:291:5)\n    at logger (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\morgan\\index.js:144:5)\n    at Layer.handleRequest (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\router\\index.js:291:5)\n    at C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\body-parser\\lib\\read.js:171:5\n    at AsyncResource.runInAsyncScope (node:async_hooks:226:14)\n    at invokeCallback (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\etorun\\AppData\\Roaming\\npm\\node_modules\\appium\\node_modules\\raw-body\\index.js:287:7)"}} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '3051', 'ETag': 'W/"beb-0SzclMtU42mOCPUTOK+4T6iny9E"', 'Date': 'Mon, 01 Jun 2026 08:45:46 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-06-01T10:45:46.976922" level="DEBUG">Finished Request</msg>
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2026-06-01T10:45:46.977573" level="TRACE">Arguments: [  ]</msg>
+<msg time="2026-06-01T10:45:46.977820" level="FAIL">No application is open</msg>
+<msg time="2026-06-01T10:45:46.982936" level="DEBUG">Traceback (most recent call last):
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\keywordgroup.py", line 15, in _run_on_failure_decorator
+    return method(*args, **kwargs)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\_applicationmanagement.py", line 70, in open_application
+    application = webdriver.Remote(command_executor=remote_url, options=options, client_config=client_config)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\appium\webdriver\webdriver.py", line 251, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        command_executor=command_executor,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...&lt;3 lines&gt;...
+        client_config=client_config,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 276, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\appium\webdriver\webdriver.py", line 345, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 468, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\express\middleware.js:144:65)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:295:15
+    at param (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:600:14)
+    at param (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:664:3)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at logger (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\morgan\index.js:144:5)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:297:9
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:582:12)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\read.js:171:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:226:14)
+    at invokeCallback (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:287:7)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\decorator\__init__.py", line 247, in fun
+    return caller(func, *(extras + args), **kw)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\keywordgroup.py", line 20, in _run_on_failure_decorator
+    raise err
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\keywordgroup.py", line 15, in _run_on_failure_decorator
+    return method(*args, **kwargs)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\_screenshot.py", line 31, in capture_page_screenshot
+    base64_screenshot = self._current_application().get_screenshot_as_base64()
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\_applicationmanagement.py", line 488, in _current_application
+    raise RuntimeError('No application is open')
+RuntimeError: No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2026-06-01T10:45:46.977451" elapsed="0.005734">No application is open</status>
+</kw>
+<msg time="2026-06-01T10:45:46.983851" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2026-06-01T10:45:46.984573" level="FAIL">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\express\middleware.js:144:65)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:295:15
+    at param (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:600:14)
+    at param (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:664:3)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at logger (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\morgan\index.js:144:5)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:297:9
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:582:12)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\read.js:171:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:226:14)
+    at invokeCallback (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:287:7)</msg>
+<msg time="2026-06-01T10:45:46.985792" level="DEBUG">Traceback (most recent call last):
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\decorator\__init__.py", line 247, in fun
+    return caller(func, *(extras + args), **kw)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\keywordgroup.py", line 20, in _run_on_failure_decorator
+    raise err
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\keywordgroup.py", line 15, in _run_on_failure_decorator
+    return method(*args, **kwargs)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\AppiumLibrary\keywords\_applicationmanagement.py", line 70, in open_application
+    application = webdriver.Remote(command_executor=remote_url, options=options, client_config=client_config)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\appium\webdriver\webdriver.py", line 251, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        command_executor=command_executor,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...&lt;3 lines&gt;...
+        client_config=client_config,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 276, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\appium\webdriver\webdriver.py", line 345, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 468, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\etorun\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\express\middleware.js:144:65)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:295:15
+    at param (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:600:14)
+    at param (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:664:3)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at logger (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\morgan\index.js:144:5)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:297:9
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:582:12)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\read.js:171:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:226:14)
+    at invokeCallback (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:287:7)</msg>
+<arg>http://localhost:4723/wd/hub</arg>
+<arg>platformName=Android</arg>
+<arg>deviceName=emulator-5556</arg>
+<arg>appPckage=com.porsche.one</arg>
+<arg>appActivity=de.porsche.product.MainActivity</arg>
+<arg>automationName=Uiautomotor2</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="FAIL" start="2026-06-01T10:45:46.927028" elapsed="0.058910">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\express\middleware.js:144:65)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:295:15
+    [ Message content over the limit has been removed. ]
+...AppData\Roaming\npm\node_modules\appium\node_modules\morgan\index.js:144:5)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:297:9
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:582:12)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\read.js:171:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:226:14)
+    at invokeCallback (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:287:7)</status>
+</kw>
+<status status="FAIL" start="2026-06-01T10:45:46.926015" elapsed="0.060392">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\express\middleware.js:144:65)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:295:15
+    [ Message content over the limit has been removed. ]
+...AppData\Roaming\npm\node_modules\appium\node_modules\morgan\index.js:144:5)
+    at Layer.handleRequest (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:342:13)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:297:9
+    at processParams (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:582:12)
+    at next (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\router\index.js:291:5)
+    at C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\body-parser\lib\read.js:171:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:226:14)
+    at invokeCallback (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\etorun\AppData\Roaming\npm\node_modules\appium\node_modules\raw-body\index.js:287:7)</status>
+</test>
+<status status="FAIL" start="2026-06-01T10:45:46.565932" elapsed="0.421591"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="My Porsche App start" id="s1" pass="0" fail="1" skip="0">My Porsche App start</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-01T10:45:46.983851" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>
