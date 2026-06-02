@@ -3,11 +3,14 @@
 Dieses Projekt dient zum Testen der MyPorsche App.
 
 ## Ziel
-Überprüfung und Validierung von Funktionen der MyPorsche Anwendung.
+Automatiseíerung einer App mit Python und Robot Framework.
 
 ## Funktionen
 - Durchführung von Testszenarien
 - Analyse von App-Verhalten
+- CI/CD integriert mit Jenkins für automatisierte Testläufe
+## Zweck
+- Demonstartion von E2E Testautomatisierung.
 
 ## Installation
 ```bash
